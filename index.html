@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Popeyes x VCCP — Competitive Media Console</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="console-header">
+    <div class="brand-lockup">
+      <div class="brand-mark">P</div>
+      <div>
+        <h1>Competitive Media Console</h1>
+        <p>Popeyes × VCCP Media</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div id="last-updated"></div>
+      <button class="filter-chip" id="theme-toggle" type="button" style="margin-top: 6px;">Toggle theme</button>
+    </div>
+  </header>
+
+  <main class="console-main">
+    <div class="filter-row" id="date-filter" role="group" aria-label="Date range">
+      <button class="filter-chip" data-range="7">Last 7 days</button>
+      <button class="filter-chip" data-range="30" aria-pressed="true">Last 30 days</button>
+      <button class="filter-chip" data-range="90">Last 90 days</button>
+    </div>
+
+    <section class="kpi-row" id="kpi-row" aria-label="Key metrics"></section>
+
+    <div class="two-col">
+      <section class="section" aria-label="Share of voice">
+        <div class="section-header">
+          <div>
+            <h2>Share of voice</h2>
+            <p class="section-sub">Estimated media share across tracked QSR chicken &amp; value competitors</p>
+          </div>
+          <button class="table-toggle" data-toggle-table="sov">View as table</button>
+        </div>
+        <div id="sov-chart"></div>
+        <div class="hidden" id="sov-table-wrap">
+          <table class="data-table" id="sov-table">
+            <thead><tr><th>Brand</th><th>Share of voice</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Spend trend">
+        <div class="section-header">
+          <div>
+            <h2>Tracked spend trend</h2>
+            <p class="section-sub">Indexed media spend, last 8 weeks</p>
+          </div>
+          <button class="table-toggle" data-toggle-table="trend">View as table</button>
+        </div>
+        <div id="trend-chart"></div>
+        <div class="chart-legend" id="trend-legend"></div>
+        <div class="hidden" id="trend-table-wrap">
+          <table class="data-table" id="trend-table">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" aria-label="Competitor tracker">
+      <div class="section-header">
+        <div>
+          <h2>Competitor tracker</h2>
+          <p class="section-sub">Spend index, share of voice trend, and standing per brand</p>
+        </div>
+      </div>
+      <div class="competitor-grid" id="competitor-grid"></div>
+    </section>
+
+    <div class="two-col">
+      <section class="section" aria-label="Creative feed">
+        <div class="section-header">
+          <div>
+            <h2>Recent creative</h2>
+            <p class="section-sub">Newly spotted competitor ad creative</p>
+          </div>
+        </div>
+        <ul class="feed-list" id="creative-feed"></ul>
+      </section>
+
+      <section class="section" aria-label="Promo calendar">
+        <div class="section-header">
+          <div>
+            <h2>Promo calendar</h2>
+            <p class="section-sub">Active &amp; upcoming competitor promotions</p>
+          </div>
+        </div>
+        <table class="data-table" id="promo-table">
+          <thead>
+            <tr><th>Brand</th><th>Promo</th><th>Channel</th><th>Window</th><th>Status</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="section" aria-label="Popeyes campaign snapshot">
+      <div class="section-header">
+        <div>
+          <h2>Popeyes campaign snapshot</h2>
+          <p class="section-sub">Own-brand campaign performance (internal media)</p>
+        </div>
+      </div>
+      <div class="campaign-list" id="campaign-list"></div>
+    </section>
+  </main>
+
+  <footer class="console-footer">
+    Mock data for prototyping — Popeyes x VCCP Competitive Media Console
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
